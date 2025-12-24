@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  color: #5f574eff;
+  font-family: "Outfit", serif;
+  font-size: 16px;
+  line-height: 2;
+  background-color: white;
+  width: 100%;
+}
+.recipe-content {
+  padding: 25px;
+}
+.img {
+  width: 100%;
+}
+h1 {
+  color: black;
+}
+h1,
+h2 {
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+}
+h2,
+ol li::marker,
+.nut-table-nums {
+  color: #854632ff;
+}
+hr {
+  margin-top: 50px;
+  margin-bottom: 25px;
+}
+.sections {
+  margin-top: 25px;
+}
+.list {
+  margin-left: 20px;
+}
+.prep-time {
+  padding: 20px;
+  background-color: #fff5faff;
+  border-radius: 20px;
+}
+.prep-time h3 {
+  color: #7b284fff;
+  font-weight: 700;
+}
+ol li::marker,
+.bold {
+  font-weight: 700;
+}
+.nutrition-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.nut-table-row td {
+  border-bottom: 1px solid #e4ded8;
+  text-align: left;
+  padding: 10px;
+}
+.nut-table-row:last-child td {
+  border-bottom: none;
+}
+
+.attribution {
+  margin-top: 50px;
+  margin-bottom: 20px;
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+@media screen and (min-width: 576px) {
+  h1 {
+    text-align: center;
+  }
+}
+@media screen and (min-width: 1024px) {
+  body {
+    background-color: #fff5faff;
+    display: flex;
+    justify-content: center;
+  }
+  .container {
+    background-color: white;
+    width: 50%;
+    padding: 25px;
+    border-radius: 20px;
+    margin: 5%;
+    line-height: 1.5;
+  }
+  .img {
+    width: 100%;
+    border-radius: 20px;
+  }
+  .attribution a:hover {
+    color: #302d2cff;
+  }
+}
